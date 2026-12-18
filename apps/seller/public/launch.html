@@ -75,12 +75,12 @@
         }
 
         var host = location.hostname.indexOf("staging") >= 0 ? "tea-pos-staging.lykostech.app" : "tea-pos.lykostech.app";
-        var url = "https://" + host + "/install";
+        var url = "https://" + host + "/install?from=v1";
         var link = document.getElementById("install");
-        // On Android, Chrome's intent link leaves the installed app for full Chrome, where the install
-        // works; without Chrome, Android opens the plain link instead.
+        // On Android, Chrome's intent link opens Chrome; from the installed old app Chrome keeps it inside the
+        // app, where from=v1 tells the new app's install page to show its card anyway (v2 task 127).
         link.href = /Android/i.test(navigator.userAgent)
-            ? "intent://" + host + "/install#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(url) + ";end"
+            ? "intent://" + host + "/install?from=v1#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(url) + ";end"
             : url;
     })();
 </script>
