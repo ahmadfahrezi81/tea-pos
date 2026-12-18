@@ -1,6 +1,6 @@
 # Task 072 — Block the seller app, send everyone to the new one
 
-**Status: live 2026-12-18 (PR #115). Follow-up: the button links to `/install?from=v1`, because from the installed old app Chrome opens the link inside the app, where the new app's install page went to sign in (v2 task 127).**
+**Status: done 2026-12-18 (PR #115, follow-up PR #116 with v2 task 127). Checked on the Android emulator against production: the installed old app shows the block, the button opens the new app's install card, and Install works.**
 
 ## The goal
 
