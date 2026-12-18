@@ -1,6 +1,6 @@
 # Task 072 — Block the seller app, send everyone to the new one
 
-**Status: built 2026-12-18, waiting on the owner's review. Not merged: merging is the block.**
+**Status: live 2026-12-18 (PR #115). Follow-up: the button links to `/install?from=v1`, because from the installed old app Chrome opens the link inside the app, where the new app's install page went to sign in (v2 task 127).**
 
 ## The goal
 
